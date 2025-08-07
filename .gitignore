@@ -1,0 +1,6 @@
+__pycache__/
+
+# Ignore compiled python files
+*.pyc
+*.pyo
+*.pyd
